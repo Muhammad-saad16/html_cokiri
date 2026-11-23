@@ -1,3 +1,4 @@
+import RotatingPhoto from "@/components/RotatingPhoto";
 import Link from "next/link";
 import { ArrowUpRight, MapPin, Play, Clock, Images } from "lucide-react";
 import { fmtDate, categoryLabel } from "@/lib/format";
@@ -131,7 +132,11 @@ export function GalleryCard({ album, large = false }) {
 export function PersonCard({ person }) {
   return (
     <div className="tile h-full">
-      {person.photoUrl ? (
+      {person.photoUrls?.length > 1 ? (
+        <div className="h-64 w-full overflow-hidden bg-neutral-200">
+          <RotatingPhoto photos={person.photoUrls} alt={person.name} />
+        </div>
+      ) : person.photoUrl ? (
         <FitImage src={person.photoUrl} alt={person.name} className="h-64 w-full" />
       ) : (
         <div className="kufic flex h-64 w-full items-center justify-center bg-black font-display text-5xl font-bold text-gold">
