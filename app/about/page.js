@@ -14,7 +14,7 @@ export const metadata = {
 };
 
 const FACILITY_PHOTOS = [
-  ["/images/main-hall.jpg", "Main lecture hall"],
+  ["/content/gallery/cok-hall-main-hall-stage.jpg", "Main lecture hall"],
   ["/images/lounge.jpg", "Reception lounge"],
   ["/images/reception.jpg", "Guest area"],
   ["/images/library.jpg", "City of Knowledge Library"],

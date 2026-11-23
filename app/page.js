@@ -14,7 +14,7 @@ import { SectionTitle } from "@/components/Ornaments";
 
 const FACILITIES = [
   ["/images/library.jpg", "The Library", "Tafsir, Hadith, Sirah, Shariah, philosophy and travelogues."],
-  ["/images/main-hall.jpg", "Main Hall", "Spacious, air-conditioned and equipped with ed-tech tools."],
+  ["/content/gallery/cok-hall-main-hall-stage.jpg", "Main Hall", "Spacious, air-conditioned and equipped with ed-tech tools."],
   ["/images/lounge.jpg", "Reception Lounge", "A dignified space to welcome scholars and guests."],
   ["/images/reception.jpg", "Guest Area", "Comfortable seating for families and visitors."],
 ];

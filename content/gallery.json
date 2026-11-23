@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "slug": "main-lecture-hall",
+      "title": "The Main Lecture Hall",
+      "date": "2026-11-23",
+      "location": "City of Knowledge, B-105, 13D/1, Gulshan-e-Iqbal, Karachi",
+      "description": "Our air-conditioned main hall: stage, podium, sofa seating for guests and rows of chairs for students.",
+      "coverImageUrl": "/content/gallery/cok-hall-main-hall-stage.jpg",
+      "images": [
+        {
+          "url": "/content/gallery/cok-hall-main-hall-stage.jpg",
+          "altText": "City of Knowledge main hall"
+        },
+        {
+          "url": "/content/gallery/cok-hall-main-hall-podium.jpg",
+          "altText": "City of Knowledge main hall"
+        },
+        {
+          "url": "/content/gallery/cok-hall-main-hall-seating.jpg",
+          "altText": "City of Knowledge main hall"
+        },
+        {
+          "url": "/content/gallery/cok-hall-main-hall-desk-view.jpg",
+          "altText": "City of Knowledge main hall"
+        },
+        {
+          "url": "/content/gallery/cok-hall-main-hall-sofas.jpg",
+          "altText": "City of Knowledge main hall"
+        },
+        {
+          "url": "/content/gallery/cok-hall-main-hall-backdrop.jpg",
+          "altText": "City of Knowledge main hall"
+        }
+      ]
+    },
+    {
       "slug": "city-of-knowledge-gathering-september-2026",
       "title": "Gathering at City of Knowledge",
       "date": "2026-09-28",
