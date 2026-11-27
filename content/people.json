@@ -12,6 +12,55 @@
         "/content/people/dr-umair-3.jpg"
       ],
       "bio": "Dr. Umair Mahmood Siddiqui is an esteemed Islamic scholar of international renown and a Professor of Comparative Study of Religions in the Department of Islamic Studies at the University of Karachi. He has served as a member of the Council of Islamic Ideology under Pakistan's Federal Ministry of Law, and serves as the Patron-in-Chief of City of Knowledge.\n\nHe represents Pakistan at conferences of the International Islamic Fiqh Academy (OIC) and has authored numerous books on theology, comparative religion, Islamic jurisprudence, law and history. He advocates a balanced approach he calls dynamic orthodoxy, firmly rooted in the Qur'an and the Seerah of the Prophet Muhammad ﷺ."
+    },
+    {
+      "slug": "syed-mehboob-ul-hassan-bukhari",
+      "order": 2,
+      "name": "Prof. Dr. Syed Mehboob ul Hassan Bukhari",
+      "designation": "Director",
+      "bio": "Dr. S. M. Mehboob ul Hassan Bukhari is a research fellow at the School of Social Science and Technology, Technical University of Munich, Germany, and an Assistant Professor in the Department of Philosophy, University of Karachi, Pakistan. He earned a distinction in graduation in Islamic Studies and later won a gold medal in MA Philosophy from the University of Karachi.\n\nHe has two distinctive international publications - \"Islamization of Knowledge: Ideals and Realities in a Globalized World\" (Adelaide University Press, Australia) and \"Trends of Liberalism and Islam in Pakistan\" (Routledge, London) - and many international academic paper presentations to his credit. He has a good command of Arabic and a working knowledge of German and French, and has been a visiting faculty member at Habib University, IBA and other well-reputed universities in Pakistan.\n\nHe also appears weekly as an expert on Islam in the modern world on national TV channels such as 92 News and Express News."
+    },
+    {
+      "slug": "mufti-syed-munawar-hussain-shah",
+      "order": 10,
+      "name": "Mufti Syed Munawar Hussain Shah",
+      "designation": "Faculty — Takhassus fil Fiqh",
+      "bio": ""
+    },
+    {
+      "slug": "mufti-abdul-baqi",
+      "order": 11,
+      "name": "Mufti Abdul Baqi",
+      "designation": "Faculty — Takhassus fil Fiqh",
+      "bio": ""
+    },
+    {
+      "slug": "dr-meharban-barvi",
+      "order": 12,
+      "name": "Dr. Meharban Barvi",
+      "designation": "Faculty — Takhassus fil Fiqh",
+      "bio": ""
+    },
+    {
+      "slug": "prof-dr-muhammad-zahid-siddique",
+      "order": 100,
+      "name": "Prof. Dr. Muhammad Zahid Siddique",
+      "designation": "Advisory Board — Department of Economics, NUST",
+      "bio": ""
+    },
+    {
+      "slug": "prof-dr-sohail-shafique",
+      "order": 101,
+      "name": "Prof. Dr. Sohail Shafique",
+      "designation": "Advisory Board — Former Chairman, Department of Islamic History, University of Karachi",
+      "bio": ""
+    },
+    {
+      "slug": "dr-ibrahim-alladin",
+      "order": 102,
+      "name": "Dr. Ibrahim Alladin",
+      "designation": "Advisory Board — Adjunct Professor, Cape Breton University, Canada",
+      "bio": ""
     }
   ]
 }

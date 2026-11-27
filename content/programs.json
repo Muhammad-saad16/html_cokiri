@@ -5,10 +5,11 @@
       "day": "Sat",
       "time": "9:00 – 10:00 pm",
       "venue": "City of Knowledge, Gulshan-e-Iqbal",
-      "title": "Weekly Dars-e-Quran — Surah Al-Jinn",
+      "title": "Weekly Dars-e-Quran & Dars-e-Hadith",
       "schedule": "Every Saturday · 9:00 – 10:00 pm",
       "coverImageUrl": "/content/posters/poster-surah-jinn.jpg",
-      "description": "Dr. Umair Mahmood Siddiqui's weekly Dars-e-Quran, currently on Surah Al-Jinn, followed by Du'a Hizb al-Bahr and a Mehfil of Durood-o-Salam.\n\nVenue: City of Knowledge, B-105, 13D/1, Gulshan-e-Iqbal, Karachi.\n\nMen may attend with their families; a separate arrangement is made for women."
+      "description": "Dr. Umair Mahmood Siddiqui's weekly Dars-e-Quran and Dars-e-Hadith, every Saturday at 9:00 pm. Currently on Surah Al-Jinn; the Hadith study recently completed Shama'il al-Tirmidhi.\n\nThe sessions explore the meanings and teachings of the Qur'an and the Prophetic traditions, their relevance to contemporary challenges, and their application in individual, family and collective life. The programme is complemented by Mehfil-e-Durood-o-Salam, the recitation of Hizb-ul-Bahr, Zikr and collective Du'a.\n\nVenue: City of Knowledge, B-105, 13D/1, Gulshan-e-Iqbal, Karachi. Individuals and families are cordially invited; a separate arrangement is made for women.",
+      "thisWeek": true
     },
     {
       "slug": "dars-e-shamail-muhammadiyyah",
@@ -18,7 +19,118 @@
       "title": "Dars-e-Shama'il Muhammadiyyah",
       "schedule": "Ongoing series · 46+ lessons on YouTube",
       "coverImageUrl": "/content/videos/yt7L5atFgRc.jpg",
-      "description": "A lesson-by-lesson study of Al-Shama'il al-Muhammadiyyah — the noble character, appearance, habits and daily life of the Prophet Muhammad ﷺ — taught by Dr. Umair Mahmood Siddiqui.\n\nRecent lessons cover the Prophet's ﷺ blessed names, his age, his lifestyle, his humility and modesty, and Sunnahs such as hijama and washing the hands before eating. Watch the series in the Media section."
+      "description": "A lesson-by-lesson study of Al-Shama'il al-Muhammadiyyah — the noble character, appearance, habits and daily life of the Prophet Muhammad ﷺ — taught by Dr. Umair Mahmood Siddiqui.\n\nRecent lessons cover the Prophet's ﷺ blessed names, his age, his lifestyle, his humility and modesty, and Sunnahs such as hijama and washing the hands before eating. Watch the series in the Media section.",
+      "thisWeek": true
+    },
+    {
+      "slug": "specialization-in-islamic-jurisprudence",
+      "day": "1 Year",
+      "time": "Takhassus fil Fiqh",
+      "venue": "City of Knowledge, Gulshan-e-Iqbal",
+      "title": "1 Year Specialization in Islamic Jurisprudence",
+      "schedule": "One-year programme · Takhassus fil Fiqh",
+      "coverImageUrl": "/images/prof-zahid-hadith-workshop.jpg",
+      "description": "An exquisitely designed one-year Specialization in Islamic Jurisprudence (Takhassus fil Fiqh) that gives students a pathway to a holistic understanding of Fiqh from various perspectives and objectives. Besides the core subjects, students study The Constitution, the Pakistan Penal Code (PPC), Modern Philosophy, Islamic History and the English Language. Both local and international speakers take part to deepen students' understanding.\n\nWorkshops and practical training: workshops held at the institute and at external venues strengthen students' ability to analyse juristic issues, evaluate scholarly positions, reason independently and apply Islamic legal principles to contemporary questions.\n\nAcademic engagement: students examine complex religious and legal questions from multiple scholarly perspectives and, through discussion and research-based work, learn to construct, present and defend well-reasoned arguments with academic rigour.\n\nLearning from leading scholars: specialised sessions with distinguished scholars from Pakistan and abroad expose students to diverse juristic approaches, advanced research methods and current developments in Islamic jurisprudence.\n\nProgramme aim: by combining academic study, practical training and scholarly mentorship, the programme prepares students for responsible scholarship, sound jurisprudential reasoning and informed participation in contemporary religious, academic and legal discourse.",
+      "thisWeek": false
+    },
+    {
+      "slug": "diploma-in-shariah",
+      "day": "1 Year",
+      "time": "Sat · Women 10 am–1 pm · Men 7–10 pm",
+      "venue": "City of Knowledge, Gulshan-e-Iqbal",
+      "title": "1 Year Diploma in Shariah",
+      "schedule": "Every Saturday · Women 10:00 am – 1:00 pm · Men 7:00 – 10:00 pm",
+      "coverImageUrl": "/content/gallery/cok-hall-main-hall-desk-view.jpg",
+      "description": "A well-integrated, comprehensive and distinctive one-year diploma introduced by City of Knowledge. It takes students with little or no knowledge of Islam to a level of deep understanding through courses based on the teachings of the Holy Qur'an, Hadith, Fiqh, Sirah and the Arabic language.\n\nWeekend classes are held every Saturday from 10:00 am to 1:00 pm for women and from 7:00 to 10:00 pm for men.",
+      "thisWeek": false
+    },
+    {
+      "slug": "history-of-western-philosophy",
+      "day": "Mon",
+      "time": "5:00 – 7:00 pm",
+      "venue": "City of Knowledge, Gulshan-e-Iqbal",
+      "title": "History of Western Philosophy Lecture Series",
+      "schedule": "Every Monday · 5:00 – 7:00 pm",
+      "coverImageUrl": "/images/library.jpg",
+      "description": "An on-site lecture series led by scholar Dr. Syed Mehboob ul Hassan, offering a structured study of the major philosophical traditions, thinkers and intellectual movements that have shaped Western thought.\n\nThe course is based on The Great Conversation: A Historical Introduction to Philosophy by Norman Melchert and David R. Morrow. It explores existence, ethics, knowledge, reason and metaphysics through a comparative study with Islamic epistemology, aiming to develop critical thinking and to equip participants to engage with contemporary philosophical debates and modern intellectual challenges.",
+      "thisWeek": true
+    },
+    {
+      "slug": "language-courses",
+      "day": "Courses",
+      "time": "Arabic & English",
+      "venue": "City of Knowledge, Gulshan-e-Iqbal",
+      "title": "Arabic & English Language Courses",
+      "schedule": "Professional Arabic and English language courses",
+      "coverImageUrl": "/images/reception.jpg",
+      "description": "City of Knowledge offers Professional Arabic and English Language Courses designed to build strong communication, writing and presentation skills. They equip learners with the linguistic proficiency needed for academic, professional and everyday contexts - from engaging in Arabic-speaking environments to excelling in global English settings.\n\nTaught by qualified instructors through modern, interactive methods, both courses provide a structured and practical learning experience that blends classical depth with contemporary relevance.",
+      "thisWeek": false
+    },
+    {
+      "slug": "mukalamah",
+      "day": "Dialogue",
+      "time": "From time to time",
+      "venue": "City of Knowledge, Gulshan-e-Iqbal",
+      "title": "Mukalamah (Dialogue)",
+      "schedule": "Held from time to time",
+      "coverImageUrl": "/images/visit-imam-soharwardi.jpg",
+      "description": "A distinctive session in which current and contemporary issues about Islam, at national and international levels, become part of a healthy discussion in a peaceful environment. Respected scholars and professors of different disciplines take part.\n\nThe aim of Mukalamah is to respect diversity and honour difference of opinion.",
+      "thisWeek": false
+    },
+    {
+      "slug": "courses-for-children",
+      "day": "Kids",
+      "time": "Courses & workshops",
+      "venue": "City of Knowledge, Gulshan-e-Iqbal",
+      "title": "Courses for Children",
+      "schedule": "Courses and workshops for children",
+      "coverImageUrl": "/images/kids-course-speech.jpg",
+      "description": "Courses and workshops designed exclusively for children, including the 40-Ahadith Course, Kids' Journey to Salah, Adab-e-Zindagi and Kids' Journey: to the Qur'an, to Ramadan, to Hajj and to Al-Aqsa, among others. Teaching Islam to children at a young age, in a suitable way, is essential - you are most welcome to bring your children to City of Knowledge.\n\nTo further encourage children's interest, speech competitions are held, motivating young minds to learn and speak up in a healthy educational environment.",
+      "thisWeek": false
+    },
+    {
+      "slug": "summer-camp",
+      "day": "Kids",
+      "time": "Two months, free of charge",
+      "venue": "City of Knowledge, Gulshan-e-Iqbal",
+      "title": "COK Summer Camp: Learning, Growth and Fun",
+      "schedule": "Two-month summer camp · completely free of charge",
+      "coverImageUrl": "/images/kids-course-speech.jpg",
+      "description": "A special two-month summer camp for children, held at the institute's campus and completely free of charge - a meaningful and enjoyable way to spend the holidays.\n\nThe camp focuses on three key areas:\n\nArabic Language: basic Arabic lessons to help children understand the language of the Qur'an and Hadith.\n\n40 Ahadith: learning forty selected sayings of the Prophet Muhammad ﷺ, with their meanings and practical lessons for everyday life.\n\nMartial Arts: basic training to improve fitness, confidence and discipline.\n\nA positive learning environment: a friendly Islamic setting where children learn under qualified instructors. Through engaging activities and practical learning, the camp encourages good manners, self-discipline and personal growth - gaining knowledge, developing useful skills and building good character in a safe, enjoyable and supportive environment.",
+      "thisWeek": false
+    },
+    {
+      "slug": "occasion-based-events-for-children",
+      "day": "Kids",
+      "time": "Special occasions",
+      "venue": "City of Knowledge, Gulshan-e-Iqbal",
+      "title": "Occasion-Based Events for Children",
+      "schedule": "14 August · 12 Rabi ul Awal",
+      "coverImageUrl": "/images/kids-course-speech.jpg",
+      "description": "Meaningful celebrations that help children learn, express and grow. City of Knowledge organizes special occasion events that engage children through learning, creativity and celebration, helping them build confidence, strengthen their values and create lasting memories in a safe and supportive environment.\n\n14 August - Independence Day Celebration: for children aged 6 to 15. Through speech competitions, national songs and talks by guest speakers, children learn the value of independence and express their love for the nation with confidence. Cash prizes are awarded to the top three positions.\n\n12 Rabi ul Awal - Celebrating Milad-un-Nabi ﷺ: a spiritually uplifting event where children learn about the life, character and teachings of the Holy Prophet Muhammad ﷺ. Through naat recitation, speeches and interactive activities, they are inspired to follow his example of kindness, honesty and good manners.",
+      "thisWeek": false
+    },
+    {
+      "slug": "islamic-education-for-women",
+      "day": "Women",
+      "time": "Saturday morning & evening",
+      "venue": "City of Knowledge, Gulshan-e-Iqbal",
+      "title": "Empowering Women Through Islamic Education",
+      "schedule": "Saturday morning Shariah Diploma · Saturday evening Dars-e-Quran",
+      "coverImageUrl": "/content/gallery/cok-hall-main-hall-sofas.jpg",
+      "description": "City of Knowledge is committed to advancing Islamic education for women through focused and accessible programmes. The Saturday morning Shariah Diploma for Women is a one-year course that deepens understanding of Islamic law and spirituality, while the Saturday evening Dars-e-Quran welcomes families to engage in collective reflection on the Qur'an's teachings.\n\nThese initiatives aim to empower women with authentic knowledge and to strengthen the spiritual foundation of our community.",
+      "thisWeek": false
+    },
+    {
+      "slug": "educational-events",
+      "day": "Events",
+      "time": "Seminars, conferences, workshops",
+      "venue": "City of Knowledge, Gulshan-e-Iqbal",
+      "title": "Educational Events & Book Launches",
+      "schedule": "Seminars · conferences · workshops · study tours · book launches",
+      "coverImageUrl": "/images/hadith-workshop-audience.jpg",
+      "description": "A wide range of educational events designed to enrich learning and broaden perspectives: seminars, conferences and workshops on contemporary issues that engage both minds and communities. Events are also organised in collaboration with different universities and institutes, and study tours combine practical exposure with academic growth. Special events mark important Islamic occasions, fostering spiritual connection alongside intellectual development, with distinguished national and international speakers regularly contributing.\n\nBook launches: occasionally, to introduce, appreciate and encourage authors, the institute hosts a Book Launch event entitled \"Kitab and Sahib-e-Kitab\" (Book and Author).",
+      "thisWeek": false
     }
   ]
 }

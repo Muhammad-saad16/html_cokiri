@@ -67,7 +67,13 @@ export default async function AboutPage() {
               <div key={p.id} className={`grid items-center gap-12 ${i % 2 ? "md:grid-cols-[1fr_20rem]" : "md:grid-cols-[20rem_1fr]"}`}>
                 <Reveal className={`relative mx-auto w-full max-w-xs ${i % 2 ? "md:order-2" : ""}`}>
                   <div className="relative aspect-[4/5] overflow-hidden shadow-[12px_12px_0_0_var(--color-gold)]">
-                    <RotatingPhoto photos={p.photoUrls?.length ? p.photoUrls : [p.photoUrl]} alt={p.name} />
+                    {p.photoUrl || p.photoUrls?.length ? (
+                      <RotatingPhoto photos={p.photoUrls?.length ? p.photoUrls : [p.photoUrl]} alt={p.name} />
+                    ) : (
+                      <div className="kufic flex h-full w-full items-center justify-center bg-black font-display text-7xl font-bold text-gold">
+                        {p.name.replace(/^(Prof\.|Dr\.|\s)+/g, "").split(" ").map((n) => n[0]).slice(0, 2).join("")}
+                      </div>
+                    )}
                   </div>
                 </Reveal>
                 <Reveal delay={0.1}>

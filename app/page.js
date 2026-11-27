@@ -30,17 +30,19 @@ export default async function HomePage() {
     getSettings(),
   ]);
 
-  const schedule = programs.map((p) => ({ href: `/programs/${p.slug}`, day: p.day, title: p.title.split(" — ")[0], time: p.time }));
+  const weekly = programs.filter((p) => p.thisWeek);
+  const schedule = weekly.map((p) => ({ href: `/programs/${p.slug}`, day: p.day, title: p.title.split(" — ")[0], time: p.time }));
   const ticker = [
     ...programs.map((p) => `${p.title} — ${p.schedule}`),
     ...news.slice(0, 2).map((n) => n.title),
   ];
   const stats = [
-    { value: programs.length, label: "Weekly programs" },
+    { value: weekly.length, label: "Weekly programs" },
     { value: videos.length, label: "Lectures online" },
     { value: videos.filter((v) => v.category === "DARS_E_QURAN").length, label: "Dars-e-Quran sessions" },
     { value: albums.reduce((n, a) => n + (a.images?.length || 0), 0), label: "Photos archived" },
   ];
+  const teachers = people.filter((p) => p.order < 100);
   const [leadNews, ...moreNews] = news;
 
   return (
@@ -118,7 +120,7 @@ export default async function HomePage() {
       )}
 
       {/* 05 — Faculty */}
-      {people.length > 0 && (
+      {teachers.length > 0 && (
         <section className="bg-coal-2 py-20 sm:py-28">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <SectionTitle
@@ -129,7 +131,7 @@ export default async function HomePage() {
               action={{ href: "/about#leadership", label: "Meet the faculty" }}
             />
             <StaggerGroup className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {people.map((p) => (
+              {teachers.map((p) => (
                 <StaggerItem key={p.id} className="h-full">
                   <PersonCard person={p} />
                 </StaggerItem>

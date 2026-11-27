@@ -38,6 +38,7 @@ collections:
               - { label: Venue, name: venue, widget: string }
               - { label: Schedule line, name: schedule, widget: string, hint: "e.g. Every Saturday · 9:00 – 10:00 pm" }
               - { label: Poster / cover image, name: coverImageUrl, widget: image }
+              - { label: Show in the "This week" strip, name: thisWeek, widget: boolean, default: false, required: false, hint: "Keep to about 3 - the hero strip has three columns." }
               - { label: Description, name: description, widget: text, hint: "Leave a blank line between paragraphs. Links are clickable." }
 
       - name: events
