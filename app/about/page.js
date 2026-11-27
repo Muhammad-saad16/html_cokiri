@@ -51,8 +51,8 @@ export default async function AboutPage() {
             </div>
           </div>
           <Reveal delay={0.1} className="space-y-4">
-            <FitImage src="/images/building-front.jpg" alt="City of Knowledge building" className="h-72 w-full shadow-[10px_10px_0_0_var(--color-gold)]" />
-            <FitImage src="/images/prof-zahid-hadith-workshop.jpg" alt="Workshop on the Significance of Hadith" className="h-60 w-full" />
+            <FitImage src="/content/gallery/cok-hall-main-hall-backdrop.jpg" alt="City of Knowledge main hall" className="h-72 w-full shadow-[10px_10px_0_0_var(--color-gold)]" />
+            <FitImage src="/content/gallery/cok-hall-main-hall-seating.jpg" alt="City of Knowledge lecture hall seating" className="h-60 w-full" />
           </Reveal>
         </div>
       </section>
