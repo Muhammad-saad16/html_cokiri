@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "motion/react";
-import { Menu, X, Phone, CalendarClock, ArrowUpRight } from "lucide-react";
+import { Menu, X, Phone, ArrowUpRight } from "lucide-react";
 import { LINKS, isActive } from "@/lib/nav";
 
 export default function SiteNav() {
@@ -25,19 +25,6 @@ export default function SiteNav() {
 
   return (
     <>
-      {/* Utility bar */}
-      <div className="hidden border-b border-line bg-black text-xs text-ivory/75 sm:block">
-        <div className="mx-auto flex h-9 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-          <Link href="/programs/weekly-dars-e-quran" className="flex items-center gap-2 hover:text-gold">
-            <CalendarClock size={14} className="text-gold" />
-            Weekly Dars-e-Quran · every Saturday, 9:00 pm · Gulshan-e-Iqbal
-          </Link>
-          <a href="tel:+923362342386" className="flex items-center gap-2 hover:text-gold">
-            <Phone size={13} className="text-gold" /> +92-336-2342386
-          </a>
-        </div>
-      </div>
-
       <header className={`sticky top-0 z-50 border-b bg-coal/95 backdrop-blur transition-all ${scrolled ? "border-line shadow-sm" : "border-transparent"}`}>
         <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8">
           <Link href="/" className="flex shrink-0 items-center" aria-label="City of Knowledge — home">
