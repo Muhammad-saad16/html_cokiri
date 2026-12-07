@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { motion } from "motion/react";
 import { ArrowRight } from "lucide-react";
@@ -11,14 +12,31 @@ const rise = (delay = 0) => ({
 });
 
 /**
- * Full-bleed photographic hero with a "this week" timetable panel
- * and a scrolling ticker of current programs underneath.
+ * Full-bleed photographic hero that cross-fades through a set of slides,
+ * with a "this week" timetable panel and a scrolling ticker underneath.
  */
-export default function Hero({ imageUrl, schedule = [], ticker = [] }) {
+export default function Hero({ images = [], interval = 6000, schedule = [], ticker = [] }) {
+  const [slide, setSlide] = useState(0);
+
+  useEffect(() => {
+    if (images.length < 2) return;
+    const t = setInterval(() => setSlide((n) => (n + 1) % images.length), interval);
+    return () => clearInterval(t);
+  }, [images.length, interval]);
+
   return (
     <section className="relative isolate overflow-hidden bg-black">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={imageUrl} alt="" className="absolute inset-0 -z-10 h-full w-full object-cover" />
+      {images.map((src, n) => (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          key={src}
+          src={src}
+          alt=""
+          aria-hidden
+          fetchPriority={n === 0 ? "high" : "low"}
+          className={`absolute inset-0 -z-10 h-full w-full object-cover transition-opacity duration-[1500ms] ${n === slide ? "opacity-100" : "opacity-0"}`}
+        />
+      ))}
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/90 via-black/60 to-black/20" />
 
       <div className="mx-auto grid max-w-7xl gap-12 px-4 pt-16 pb-20 sm:px-6 lg:min-h-[calc(100vh-17rem)] lg:items-center lg:px-8 lg:py-24">

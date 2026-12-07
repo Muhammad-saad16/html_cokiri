@@ -1,6 +1,280 @@
 {
   "items": [
     {
+      "slug": "programme-posters",
+      "title": "Programme Posters",
+      "date": "2026-12-06",
+      "location": "City of Knowledge, B-105, 13D/1, Gulshan-e-Iqbal, Karachi",
+      "description": "Posters from our Dars-e-Quran sessions, seminars, workshops, courses, conferences and lecture tours.",
+      "coverImageUrl": "/content/gallery/posters/cok-poster-17.jpg",
+      "images": [
+        {
+          "url": "/content/gallery/posters/cok-poster-01.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-02.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-03.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-04.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-05.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-06.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-07.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-08.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-09.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-10.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-11.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-12.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-13.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-14.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-15.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-16.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-17.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-18.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-19.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-20.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-21.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-22.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-23.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-24.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-25.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-26.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-27.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-28.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-29.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-30.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-31.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-32.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-33.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-34.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-35.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-36.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-37.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-38.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-39.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-40.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-41.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-42.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-43.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-44.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-45.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-46.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-47.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-48.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-49.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-50.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-51.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-52.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-53.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-54.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-55.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-56.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-57.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-58.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-59.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-60.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-61.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-62.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-63.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-64.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-65.jpg",
+          "altText": "City of Knowledge programme poster"
+        },
+        {
+          "url": "/content/gallery/posters/cok-poster-66.jpg",
+          "altText": "City of Knowledge programme poster"
+        }
+      ]
+    },
+    {
       "slug": "main-lecture-hall",
       "title": "The Main Lecture Hall",
       "date": "2026-11-23",
@@ -234,6 +508,28 @@
           "url": "/content/visits/slode45.jpg",
           "altText": "Dr. Umair Mahmood Siddiqui delivering a lecture",
           "caption": "Dr. Umair Mahmood Siddiqui delivering a lecture"
+        }
+      ]
+    },
+    {
+      "slug": "meetings-with-scholars",
+      "title": "Meetings with Scholars & Guests",
+      "date": null,
+      "location": "City of Knowledge, Karachi",
+      "description": "Dr. Umair Mahmood Siddiqui receiving scholars and guests.",
+      "coverImageUrl": "/content/gallery/meetings/cok-meeting-01.jpg",
+      "images": [
+        {
+          "url": "/content/gallery/meetings/cok-meeting-01.jpg",
+          "altText": "Dr. Umair Mahmood Siddiqui with guests at City of Knowledge"
+        },
+        {
+          "url": "/content/gallery/meetings/cok-meeting-02.jpg",
+          "altText": "Dr. Umair Mahmood Siddiqui with guests at City of Knowledge"
+        },
+        {
+          "url": "/content/gallery/meetings/cok-meeting-03.jpg",
+          "altText": "Dr. Umair Mahmood Siddiqui with guests at City of Knowledge"
         }
       ]
     }

@@ -19,6 +19,8 @@ const FACILITIES = [
   ["/images/reception.jpg", "Guest Area", "Comfortable seating for families and visitors."],
 ];
 
+const heroSlides = [1, 2, 3, 4, 5].map((n) => `/images/hero/hero-0${n}.jpg`);
+
 export default async function HomePage() {
   const [events, videos, people, programs, news, albums] = await Promise.all([
     getList("events", { limit: 3 }),
@@ -47,7 +49,7 @@ export default async function HomePage() {
 
   return (
     <div>
-      <Hero imageUrl="/images/hero-library.jpeg" schedule={schedule} ticker={ticker} />
+      <Hero images={heroSlides} schedule={schedule} ticker={ticker} />
 
       {/* 01 — Introduction */}
       <section className="py-20 sm:py-28">
