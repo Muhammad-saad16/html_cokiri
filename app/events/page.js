@@ -1,4 +1,5 @@
-import { getList } from "@/lib/cms";
+import { getItem, getList } from "@/lib/cms";
+import Lightbox from "@/components/Lightbox";
 import { EventCard } from "@/components/Cards";
 import { StaggerGroup, StaggerItem } from "@/components/motion/Stagger";
 import { PageHeader, SectionTitle } from "@/components/Ornaments";
@@ -10,6 +11,7 @@ const when = (d) => (/^\d{4}-\d{2}$/.test(d) ? new Date(`${d}-28`) : new Date(d)
 
 export default async function EventsPage() {
   const events = await getList("events");
+  const posters = (await getItem("gallery-albums", "programme-posters"))?.images || [];
   const now = new Date();
   const upcoming = events.filter((e) => when(e.startDate) >= now);
   const past = events.filter((e) => when(e.startDate) < now);
@@ -42,6 +44,12 @@ export default async function EventsPage() {
             </>
           )}
           {events.length === 0 && <p className="text-center text-muted">No events published yet.</p>}
+          {posters.length > 0 && (
+            <div className="mt-20">
+              <SectionTitle kicker="Posters" title="Event Posters" />
+              <Lightbox images={posters} fallbackAlt="City of Knowledge programme poster" />
+            </div>
+          )}
         </div>
       </section>
     </>
