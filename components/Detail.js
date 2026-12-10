@@ -38,7 +38,7 @@ export function Prose({ text, className = "" }) {
   return (
     <div className={`space-y-4 text-[17px] leading-relaxed text-ivory/85 ${className}`}>
       {text.split("\n\n").map((para, i) => (
-        <p key={i} className="whitespace-pre-line">
+        <p key={i} dir="auto" className="whitespace-pre-line">
           {para.split(URL_RE).map((part, j) =>
             part.startsWith("http") ? (
               <a
