@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "slug": "manahil-al-irfan-jan-2027",
+      "title": "Manahil al-‘Irfan fi ‘Ulum al-Qur’an — Book Study",
+      "startDate": "2027-01-08",
+      "location": "City of Knowledge, B-105, 13D/1, Gulshan-e-Iqbal, Karachi",
+      "coverImageUrl": "/content/posters/poster-manahil-al-irfan-jan-2027.jpg",
+      "summary": "8, 9, 15 and 16 January. Fridays 3:00–7:00 pm, Saturdays 2:00–6:00 pm. Taught by Dr. Abd al-Rahim al-Bayoumi of al-Azhar University. Separate seating for women.",
+      "description": "8, 9, 15 and 16 January. Fridays 3:00–7:00 pm, Saturdays 2:00–6:00 pm. Taught by Dr. Abd al-Rahim al-Bayoumi of al-Azhar University. Separate seating for women."
+    },
+    {
+      "slug": "takhassus-convocation-jan-2027",
+      "title": "Annual Convocation — Takhassus fil Fiqh al-Islami",
+      "startDate": "2027-01-10",
+      "location": "City of Knowledge, B-105, 13D/1, Gulshan-e-Iqbal, Karachi",
+      "coverImageUrl": "/content/posters/poster-takhassus-convocation-jan-2027.jpg",
+      "summary": "Sunday 10 January, 6:00 pm. Graduation of 26 students, with a keynote by Dr. Abd al-Rahim al-Bayoumi of al-Azhar University on contemporary intellectual challenges.",
+      "description": "Sunday 10 January, 6:00 pm. Graduation of 26 students, with a keynote by Dr. Abd al-Rahim al-Bayoumi of al-Azhar University on contemporary intellectual challenges."
+    },
+    {
+      "slug": "quran-and-its-sciences-lectures-jan-2027",
+      "title": "Lectures on the Holy Qur’an and its Sciences",
+      "startDate": "2027-01-11",
+      "location": "City of Knowledge, B-105, 13D/1, Gulshan-e-Iqbal, Karachi",
+      "coverImageUrl": "/content/posters/poster-quran-and-its-sciences-lectures-jan-2027.jpg",
+      "summary": "11–14 and 18–19 January, 5:00–8:00 pm, with a special majlis of Ijazah in Hadith. Dr. Abd al-Rahim al-Bayoumi of al-Azhar University.",
+      "description": "11–14 and 18–19 January, 5:00–8:00 pm, with a special majlis of Ijazah in Hadith. Dr. Abd al-Rahim al-Bayoumi of al-Azhar University."
+    },
+    {
+      "slug": "ibn-arabi-majlis-jan-2027",
+      "title": "Majlis on al-Shaykh al-Akbar Ibn al-‘Arabi",
+      "startDate": "2027-01-17",
+      "location": "City of Knowledge, B-105, 13D/1, Gulshan-e-Iqbal, Karachi",
+      "coverImageUrl": "/content/posters/poster-ibn-arabi-majlis-jan-2027.jpg",
+      "summary": "Sunday 17 January, 2:00–4:00 pm. A scholarly reading of al-Futuhat al-Makkiyya and Fusus al-Hikam with Dr. Abd al-Rahim al-Bayoumi.",
+      "description": "Sunday 17 January, 2:00–4:00 pm. A scholarly reading of al-Futuhat al-Makkiyya and Fusus al-Hikam with Dr. Abd al-Rahim al-Bayoumi."
+    },
+    {
       "slug": "milad-un-nabi-kids-program-2026",
       "title": "Milad-un-Nabi ﷺ Kids Program — Children & the Internet",
       "startDate": "2026-09",

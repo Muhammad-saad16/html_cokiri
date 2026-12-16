@@ -3,11 +3,27 @@
     {
       "slug": "programme-posters",
       "title": "Programme Posters",
-      "date": "2026-12-12",
+      "date": "2026-12-16",
       "location": "City of Knowledge, B-105, 13D/1, Gulshan-e-Iqbal, Karachi",
       "description": "Posters from our Dars-e-Quran sessions, seminars, workshops, courses, conferences and lecture tours.",
       "coverImageUrl": "/content/gallery/posters/cok-poster-17.jpg",
       "images": [
+        {
+          "url": "/content/posters/poster-manahil-al-irfan-jan-2027.jpg",
+          "altText": "Manahil al-‘Irfan fi ‘Ulum al-Qur’an — Book Study poster"
+        },
+        {
+          "url": "/content/posters/poster-takhassus-convocation-jan-2027.jpg",
+          "altText": "Annual Convocation — Takhassus fil Fiqh al-Islami poster"
+        },
+        {
+          "url": "/content/posters/poster-quran-and-its-sciences-lectures-jan-2027.jpg",
+          "altText": "Lectures on the Holy Qur’an and its Sciences poster"
+        },
+        {
+          "url": "/content/posters/poster-ibn-arabi-majlis-jan-2027.jpg",
+          "altText": "Majlis on al-Shaykh al-Akbar Ibn al-‘Arabi poster"
+        },
         {
           "url": "/content/posters/poster-al-madinah-al-munawwarah.jpg",
           "altText": "Al-Madinah al-Munawwarah — special Dars series poster"

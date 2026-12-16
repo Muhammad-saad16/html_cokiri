@@ -13,7 +13,7 @@ export default async function EventsPage() {
   const events = await getList("events");
   const posters = (await getItem("gallery-albums", "programme-posters"))?.images || [];
   const now = new Date();
-  const upcoming = events.filter((e) => when(e.startDate) >= now);
+  const upcoming = events.filter((e) => when(e.startDate) >= now).reverse(); // soonest first
   const past = events.filter((e) => when(e.startDate) < now);
 
   const grid = (list) => (
